@@ -1,0 +1,35 @@
+# Private data: never commit
+data/
+raw/
+analysis/private/
+*.csv
+*.xlsx
+cleaned_connections.json
+.env
+.env.*
+!.env.example
+!web/public/sample/*.csv
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.coverage
+htmlcov/
+.ipynb_checkpoints/
+
+# Web
+node_modules/
+web/dist/
+web/dist-ssr/
+web/coverage/
+web/playwright-report/
+web/test-results/
+
+# OS and editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.log
