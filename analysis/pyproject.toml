@@ -14,6 +14,7 @@ ignore = ["B905", "E501"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
+pythonpath = ["."]
 
 [tool.coverage.run]
 source = ["cng"]
