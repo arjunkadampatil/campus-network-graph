@@ -1,0 +1,424 @@
+Notes:
+"This is a made-up sample in the format of a LinkedIn Connections.csv export. Every person and company in it is fictional."
+
+First Name,Last Name,URL,Email Address,Company,Position,Connected On
+Dax,Northcote,,,,Research Intern,29 Nov 2026
+Fenna,Fairhaven,,,Blue Yonder Airlines,Software Engineer,24 Nov 2026
+Oren,Larkspur,,,Northwind Labs,Product Manager,21 Nov 2026
+Nell,Ivesdale,,,Woodgrove Bank,Machine Learning Engineer,17 Nov 2026
+Gus,Quill,,,Lucerne Publishing,Student,15 Nov 2026
+Rue,Tolliver,,,,Student,12 Nov 2026
+Hollis,Copperfield,,,Northwind Labs,Backend Developer,07 Nov 2026
+Zev,Larkspur,,,Coho Vineyard,Student,06 Nov 2026
+Dax,Copperfield,,,Coho Vineyard,Software Engineer,03 Nov 2026
+Yara,Pennywhistle,,,Wide World Importers,Backend Developer,02 Nov 2026
+Oren,Ivesdale,,,Adventure Works,Research Intern,01 Nov 2026
+Nell,Marrow,,,Tailspin Robotics,Student,30 Oct 2026
+Pia,Juniper,,,Litware,Student,28 Oct 2026
+Quin,Brightwater,,,,Software Engineer,25 Oct 2026
+Elio,Pennywhistle,,,Globex Analytics,Research Intern,24 Oct 2026
+Quin,Moorcroft,,,,Research Intern,23 Oct 2026
+Rue,Kestrel,,,Northwind Labs,Research Intern,23 Oct 2026
+Rue,Everly,,,Wide World Importers,Teaching Assistant,22 Oct 2026
+Avery,Penhale,,,Northwind Labs,Data Scientist,17 Oct 2026
+Oren,Kestrel,,,Proseware,Frontend Developer,16 Oct 2026
+Avery,Ashgrove,,,Adventure Works,Frontend Developer,14 Oct 2026
+Quin,Juniper,,,Coho Vineyard,Research Intern,13 Oct 2026
+Dax,Northcote,,,Coho Vineyard,Student,13 Oct 2026
+Ines,Pennywhistle,,,Litware,Software Engineer,12 Oct 2026
+Tove,Larkspur,,,Northwind Labs,Business Analyst,11 Oct 2026
+Milo,Quill,,,Globex Analytics,Software Engineer,11 Oct 2026
+Wren,Penhale,,,Contoso,Software Engineer,11 Oct 2026
+Cleo,Quill,,,Litware,Student,10 Oct 2026
+Gus,Pennywhistle,,,Litware,Backend Developer,06 Oct 2026
+Lumi,Marrow,,,Globex Analytics,Student,06 Oct 2026
+Kit,Quill,,,Coho Vineyard,Frontend Developer,05 Oct 2026
+Cleo,Oakhollow,,,Northwind Labs,Data Analyst,05 Oct 2026
+Rue,Kestrel,,,Tailspin Robotics,Software Engineer,02 Oct 2026
+Avery,Quill,,,Wide World Importers,Student,28 Sep 2026
+Xavi,Everly,,,Tailspin Robotics,Business Analyst,28 Sep 2026
+Gus,Larkspur,,,Northwind Labs,Software Engineer,27 Sep 2026
+Elio,Brightwater,,,Initech,Data Analyst,26 Sep 2026
+Cleo,Pennywhistle,,,Coho Vineyard,Data Analyst,25 Sep 2026
+Vela,Northcote,,,Initech,Student,24 Sep 2026
+Rue,Brightwater,,,Adventure Works,Backend Developer,24 Sep 2026
+Vela,Pennywhistle,,,Contoso,Machine Learning Engineer,20 Sep 2026
+Gus,Quill,,,Tailspin Robotics,Data Analyst,19 Sep 2026
+Nell,Pennywhistle,,,Contoso,Research Intern,14 Sep 2026
+Elio,Everly,,,Tailspin Robotics,Business Analyst,11 Sep 2026
+Wren,Everly,,,Northwind Labs,Data Analyst,08 Sep 2026
+Cleo,Ashgrove,,,Globex Analytics,Software Engineer,07 Sep 2026
+Gus,Northcote,,,Contoso,Product Manager,05 Sep 2026
+Tove,Ashgrove,,,Lucerne Publishing,Student,03 Sep 2026
+Bram,Penhale,,,Fabrikam,Backend Developer,03 Sep 2026
+Milo,Hawthorne,,,,Data Analyst,31 Aug 2026
+Elio,Brightwater,,,Contoso,Data Analyst,29 Aug 2026
+Lumi,Penhale,,,Contoso,Founder,28 Aug 2026
+Elio,Moorcroft,,,Northwind Labs,Software Engineer,25 Aug 2026
+Nell,Quill,,,Wide World Importers,Software Engineer,24 Aug 2026
+Ugo,Everly,,,Fabrikam,Student,20 Aug 2026
+Vela,Brightwater,,,Globex Analytics,Data Analyst,18 Aug 2026
+Sol,Juniper,,,Contoso,Data Analyst,14 Aug 2026
+Cleo,Kestrel,,,Litware,Student,13 Aug 2026
+Jory,Everly,,,Proseware,Product Manager,10 Aug 2026
+Tove,Pennywhistle,,,Wide World Importers,Frontend Developer,09 Aug 2026
+Dax,Kestrel,,,Litware,Backend Developer,09 Aug 2026
+Jory,Dunmore,,,Blue Yonder Airlines,Research Intern,22 Jul 2026
+Hollis,Glimmer,,,Woodgrove Bank,Business Analyst,21 Jul 2026
+Avery,Penhale,,,Fabrikam,Data Analyst,19 Jul 2026
+Elio,Copperfield,,,,Student,17 Jul 2026
+Bram,Marrow,,,Contoso,Data Scientist,15 Jul 2026
+Lumi,Ivesdale,,,Wide World Importers,Backend Developer,12 Jul 2026
+Kit,Ashgrove,,,Initech,Product Manager,12 Jul 2026
+Nell,Tolliver,,,Tailspin Robotics,Research Intern,04 Jul 2026
+Fenna,Quill,,,Initech,Data Analyst,02 Jul 2026
+Milo,Fairhaven,,,Fabrikam,Software Engineer,28 Jun 2026
+Hollis,Dunmore,,,Lucerne Publishing,Machine Learning Engineer,27 Jun 2026
+Bram,Larkspur,,,Contoso,Product Manager,24 Jun 2026
+Xavi,Quill,,,Blue Yonder Airlines,Founder,19 Jun 2026
+Kit,Kestrel,,,,Software Engineer,17 Jun 2026
+Sol,Ivesdale,,,Fabrikam,Product Manager,17 Jun 2026
+Wren,Fairhaven,,,,Student,17 Jun 2026
+Kit,Copperfield,,,Globex Analytics,Product Manager,14 Jun 2026
+Ines,Glimmer,,,Lucerne Publishing,Backend Developer,09 Jun 2026
+Rue,Hawthorne,,,Fabrikam,Student,05 Jun 2026
+Gus,Dunmore,,,Northwind Labs,Software Engineer,01 Jun 2026
+Quin,Ivesdale,,,Contoso,Frontend Developer,26 May 2026
+Quin,Copperfield,,,Globex Analytics,Data Scientist,24 May 2026
+Hollis,Hawthorne,,,Blue Yonder Airlines,Student,22 May 2026
+Bram,Dunmore,,,Tailspin Robotics,Software Engineer,22 May 2026
+Milo,Quill,,,Contoso,Data Scientist,19 May 2026
+Elio,Larkspur,,,Contoso,Data Analyst,19 May 2026
+Nell,Copperfield,,,Fabrikam,Backend Developer,11 May 2026
+Quin,Ashgrove,,,Contoso,Frontend Developer,30 Apr 2026
+Nell,Tolliver,,,Fabrikam,Teaching Assistant,26 Apr 2026
+Nell,Fairhaven,,,Tailspin Robotics,Student,25 Apr 2026
+Nell,Quill,,,Northwind Labs,Data Analyst,21 Apr 2026
+Jory,Pennywhistle,,,Globex Analytics,Frontend Developer,18 Apr 2026
+Pia,Ashgrove,,,Wide World Importers,Product Manager,13 Apr 2026
+Pia,Juniper,,,Wide World Importers,Business Analyst,10 Apr 2026
+Quin,Moorcroft,,,Globex Analytics,Student,04 Apr 2026
+Sol,Moorcroft,,,Coho Vineyard,Frontend Developer,27 Mar 2026
+Avery,Pennywhistle,,,Lucerne Publishing,Data Scientist,21 Mar 2026
+Bram,Juniper,,,Contoso,Research Intern,21 Mar 2026
+Pia,Marrow,,,Globex Analytics,Software Engineer,17 Mar 2026
+Avery,Northcote,,,Fabrikam,Frontend Developer,13 Mar 2026
+Fenna,Marrow,,,Tailspin Robotics,Data Analyst,13 Mar 2026
+Dax,Marrow,,,Initech,Teaching Assistant,12 Mar 2026
+Vela,Copperfield,,,Contoso,Student,10 Mar 2026
+Gus,Fairhaven,,,Contoso,Student,08 Mar 2026
+Wren,Ivesdale,,,Wide World Importers,Data Scientist,02 Mar 2026
+Ugo,Penhale,,,Lucerne Publishing,Student,28 Feb 2026
+Wren,Pennywhistle,,,Tailspin Robotics,Software Engineer,26 Feb 2026
+Elio,Everly,,,Contoso,Business Analyst,25 Feb 2026
+Cleo,Larkspur,,,Northwind Labs,Research Intern,19 Feb 2026
+Xavi,Glimmer,,,Wide World Importers,Founder,13 Feb 2026
+Lumi,Fairhaven,,,,Student,12 Feb 2026
+Kit,Penhale,,,,Machine Learning Engineer,11 Feb 2026
+Zev,Ashgrove,,,Blue Yonder Airlines,Founder,03 Feb 2026
+Oren,Kestrel,,,Adventure Works,Software Engineer,28 Jan 2026
+Yara,Brightwater,,,Litware,Student,21 Jan 2026
+Zev,Moorcroft,,,Fabrikam,Business Analyst,17 Jan 2026
+Avery,Penhale,,,Contoso,Student,17 Jan 2026
+Milo,Pennywhistle,,,,Data Analyst,17 Jan 2026
+Dax,Brightwater,,,Contoso,Product Manager,15 Jan 2026
+Oren,Kestrel,,,Initech,Frontend Developer,09 Jan 2026
+Ines,Ivesdale,,,Fabrikam,Frontend Developer,08 Jan 2026
+Avery,Larkspur,,,Initech,Machine Learning Engineer,04 Jan 2026
+Wren,Pennywhistle,,,Globex Analytics,Software Engineer,27 Dec 2025
+Avery,Brightwater,,,Blue Yonder Airlines,Frontend Developer,26 Dec 2025
+Tove,Ashgrove,,,Blue Yonder Airlines,Software Engineer,26 Dec 2025
+Lumi,Kestrel,,,Fourth Coffee,Machine Learning Engineer,23 Dec 2025
+Pia,Glimmer,,,Initech,Machine Learning Engineer,21 Dec 2025
+Fenna,Glimmer,,,Globex Analytics,Machine Learning Engineer,18 Dec 2025
+Dax,Marrow,,,Contoso,Research Intern,18 Dec 2025
+Oren,Marrow,,,Northwind Labs,Software Engineer,10 Dec 2025
+Rue,Quill,,,Blue Yonder Airlines,Student,10 Dec 2025
+Ines,Copperfield,,,Northwind Labs,Research Intern,06 Dec 2025
+Lumi,Copperfield,,,Wide World Importers,Student,05 Dec 2025
+Bram,Kestrel,,,,Research Intern,02 Dec 2025
+Bram,Ivesdale,,,Proseware,Software Engineer,02 Dec 2025
+Gus,Northcote,,,,Student,27 Nov 2025
+Yara,Quill,,,Globex Analytics,Data Scientist,19 Nov 2025
+Hollis,Hawthorne,,,Coho Vineyard,Backend Developer,19 Nov 2025
+Elio,Quill,,,Initech,Research Intern,18 Nov 2025
+Zev,Quill,,,Fabrikam,Frontend Developer,18 Nov 2025
+Fenna,Pennywhistle,,,Woodgrove Bank,Frontend Developer,17 Nov 2025
+Lumi,Ivesdale,,,Wide World Importers,Backend Developer,16 Nov 2025
+Avery,Fairhaven,,,Contoso,Data Analyst,13 Nov 2025
+Zev,Brightwater,,,,Frontend Developer,09 Nov 2025
+Oren,Pennywhistle,,,Fabrikam,Backend Developer,04 Nov 2025
+Rue,Quill,,,Initech,Machine Learning Engineer,03 Nov 2025
+Yara,Northcote,,,,Teaching Assistant,01 Nov 2025
+Fenna,Ashgrove,,,Adventure Works,Data Analyst,29 Oct 2025
+Milo,Northcote,,,Litware,Backend Developer,29 Oct 2025
+Pia,Brightwater,,,Globex Analytics,Data Analyst,28 Oct 2025
+Jory,Northcote,,,Wide World Importers,Student,27 Oct 2025
+Bram,Hawthorne,,,Fourth Coffee,Research Intern,26 Oct 2025
+Milo,Glimmer,,,Adventure Works,Research Intern,25 Oct 2025
+Lumi,Hawthorne,,,Blue Yonder Airlines,Machine Learning Engineer,24 Oct 2025
+Xavi,Tolliver,,,Coho Vineyard,Machine Learning Engineer,22 Oct 2025
+Ugo,Pennywhistle,,,Globex Analytics,Business Analyst,18 Oct 2025
+Wren,Fairhaven,,,Wide World Importers,Machine Learning Engineer,12 Oct 2025
+Pia,Ivesdale,,,,Student,08 Oct 2025
+Dax,Fairhaven,,,,Business Analyst,01 Oct 2025
+Wren,Hawthorne,,,Northwind Labs,Software Engineer,01 Oct 2025
+Avery,Northcote,,,,Data Analyst,21 Sep 2025
+Sol,Tolliver,,,,Student,17 Sep 2025
+Oren,Ivesdale,,,Lucerne Publishing,Teaching Assistant,15 Sep 2025
+Rue,Kestrel,,,Globex Analytics,Student,15 Sep 2025
+Tove,Everly,,,Initech,Founder,12 Sep 2025
+Zev,Copperfield,,,Fabrikam,Software Engineer,09 Sep 2025
+Wren,Larkspur,,,Fabrikam,Student,06 Sep 2025
+Xavi,Ashgrove,,,Globex Analytics,Student,30 Aug 2025
+Vela,Northcote,,,Contoso,Frontend Developer,25 Aug 2025
+Sol,Northcote,,,Fabrikam,Research Intern,24 Aug 2025
+Nell,Dunmore,,,,Research Intern,24 Aug 2025
+Ines,Ashgrove,,,Initech,Research Intern,20 Aug 2025
+Zev,Ashgrove,,,Contoso,Data Analyst,20 Aug 2025
+Dax,Ashgrove,,,Woodgrove Bank,Founder,19 Aug 2025
+Dax,Juniper,,,Wide World Importers,Backend Developer,15 Aug 2025
+Avery,Fairhaven,,,Contoso,Software Engineer,15 Aug 2025
+Gus,Kestrel,,,Wide World Importers,Business Analyst,15 Aug 2025
+Quin,Pennywhistle,,,Woodgrove Bank,Backend Developer,10 Aug 2025
+Xavi,Larkspur,,,Blue Yonder Airlines,Research Intern,07 Aug 2025
+Bram,Copperfield,,,Lucerne Publishing,Data Analyst,06 Aug 2025
+Lumi,Ashgrove,,,,Data Analyst,30 Jul 2025
+Elio,Glimmer,,,Contoso,Software Engineer,30 Jul 2025
+Avery,Penhale,,,Contoso,Data Scientist,27 Jul 2025
+Dax,Northcote,,,Northwind Labs,Data Analyst,27 Jul 2025
+Quin,Fairhaven,,,Coho Vineyard,Frontend Developer,22 Jul 2025
+Kit,Tolliver,,,Northwind Labs,Research Intern,20 Jul 2025
+Jory,Juniper,,,Proseware,Founder,13 Jul 2025
+Wren,Ashgrove,,,Proseware,Student,13 Jul 2025
+Quin,Penhale,,,Woodgrove Bank,Student,11 Jul 2025
+Elio,Copperfield,,,Initech,Backend Developer,09 Jul 2025
+Kit,Larkspur,,,Initech,Student,07 Jul 2025
+Ines,Fairhaven,,,Northwind Labs,Research Intern,01 Jul 2025
+Tove,Tolliver,,,Fabrikam,Software Engineer,29 Jun 2025
+Wren,Quill,,,Fourth Coffee,Software Engineer,28 Jun 2025
+Tove,Hawthorne,,,Northwind Labs,Teaching Assistant,28 Jun 2025
+Hollis,Larkspur,,,Lucerne Publishing,Student,26 Jun 2025
+Xavi,Copperfield,,,Contoso,Software Engineer,20 Jun 2025
+Quin,Ashgrove,,,Wide World Importers,Frontend Developer,19 Jun 2025
+Oren,Moorcroft,,,Litware,Software Engineer,14 Jun 2025
+Cleo,Juniper,,,Lucerne Publishing,Data Analyst,13 Jun 2025
+Quin,Copperfield,,,Tailspin Robotics,Product Manager,04 Jun 2025
+Vela,Northcote,,,Wide World Importers,Student,03 Jun 2025
+Dax,Ashgrove,,,Northwind Labs,Student,03 Jun 2025
+Vela,Larkspur,,,Litware,Software Engineer,31 May 2025
+Kit,Hawthorne,,,Contoso,Research Intern,31 May 2025
+Elio,Penhale,,,Coho Vineyard,Machine Learning Engineer,25 May 2025
+Vela,Quill,,,Contoso,Machine Learning Engineer,20 May 2025
+Dax,Quill,,,Lucerne Publishing,Business Analyst,20 May 2025
+Avery,Larkspur,,,,Student,19 May 2025
+Dax,Moorcroft,,,Coho Vineyard,Frontend Developer,18 May 2025
+Ines,Glimmer,,,Contoso,Research Intern,14 May 2025
+Pia,Penhale,,,Wide World Importers,Data Analyst,08 May 2025
+Wren,Ashgrove,,,Litware,Student,08 May 2025
+Fenna,Ivesdale,,,,Data Scientist,08 May 2025
+Dax,Hawthorne,,,,Student,06 May 2025
+Ugo,Oakhollow,,,Initech,Frontend Developer,16 Apr 2025
+Zev,Larkspur,,,,Teaching Assistant,16 Apr 2025
+Lumi,Moorcroft,,,,Research Intern,16 Apr 2025
+Kit,Juniper,,,Wide World Importers,Frontend Developer,12 Apr 2025
+Vela,Larkspur,,,Litware,Data Analyst,06 Apr 2025
+Avery,Glimmer,,,Coho Vineyard,Research Intern,05 Apr 2025
+Tove,Brightwater,,,Contoso,Data Analyst,26 Mar 2025
+Yara,Penhale,,,Adventure Works,Research Intern,22 Mar 2025
+Gus,Larkspur,,,Wide World Importers,Frontend Developer,20 Mar 2025
+Gus,Copperfield,,,,Software Engineer,18 Mar 2025
+Nell,Juniper,,,Wide World Importers,Data Analyst,12 Mar 2025
+Wren,Dunmore,,,Fabrikam,Machine Learning Engineer,07 Mar 2025
+Vela,Penhale,,,Litware,Founder,06 Mar 2025
+Oren,Pennywhistle,,,Globex Analytics,Software Engineer,03 Mar 2025
+Pia,Moorcroft,,,Wide World Importers,Software Engineer,26 Feb 2025
+Wren,Ivesdale,,,,Business Analyst,26 Feb 2025
+Dax,Marrow,,,,Frontend Developer,23 Feb 2025
+Rue,Hawthorne,,,Northwind Labs,Founder,23 Feb 2025
+Hollis,Ashgrove,,,Woodgrove Bank,Student,22 Feb 2025
+Kit,Fairhaven,,,,Software Engineer,21 Feb 2025
+Yara,Larkspur,,,Fourth Coffee,Product Manager,18 Feb 2025
+Cleo,Moorcroft,,,Litware,Backend Developer,13 Feb 2025
+Sol,Juniper,,,,Frontend Developer,13 Feb 2025
+Lumi,Northcote,,,Litware,Frontend Developer,11 Feb 2025
+Dax,Penhale,,,Woodgrove Bank,Student,06 Feb 2025
+Jory,Glimmer,,,Contoso,Founder,04 Feb 2025
+Wren,Glimmer,,,Contoso,Software Engineer,03 Feb 2025
+Gus,Fairhaven,,,Fourth Coffee,Software Engineer,01 Feb 2025
+Ines,Kestrel,,,Northwind Labs,Research Intern,31 Jan 2025
+Ines,Fairhaven,,,Globex Analytics,Research Intern,31 Jan 2025
+Lumi,Copperfield,,,Adventure Works,Backend Developer,25 Jan 2025
+Oren,Quill,,,Adventure Works,Software Engineer,21 Jan 2025
+Bram,Hawthorne,,,Initech,Student,17 Jan 2025
+Nell,Northcote,,,Globex Analytics,Software Engineer,16 Jan 2025
+Cleo,Tolliver,,,Fourth Coffee,Research Intern,15 Jan 2025
+Wren,Glimmer,,,Fabrikam,Data Analyst,12 Jan 2025
+Tove,Glimmer,,,Lucerne Publishing,Student,09 Jan 2025
+Gus,Brightwater,,,Lucerne Publishing,Software Engineer,09 Jan 2025
+Sol,Kestrel,,,Wide World Importers,Founder,05 Jan 2025
+Zev,Ashgrove,,,Fabrikam,Student,01 Jan 2025
+Bram,Copperfield,,,Northwind Labs,Machine Learning Engineer,23 Dec 2024
+Rue,Juniper,,,Proseware,Product Manager,22 Dec 2024
+Nell,Kestrel,,,Adventure Works,Research Intern,22 Dec 2024
+Oren,Juniper,,,Northwind Labs,Business Analyst,17 Dec 2024
+Gus,Oakhollow,,,Northwind Labs,Data Analyst,17 Dec 2024
+Yara,Kestrel,,,Contoso,Student,13 Dec 2024
+Zev,Dunmore,,,Wide World Importers,Student,11 Dec 2024
+Yara,Marrow,,,Globex Analytics,Research Intern,11 Dec 2024
+Gus,Fairhaven,,,Lucerne Publishing,Product Manager,09 Dec 2024
+Gus,Brightwater,,,,Product Manager,09 Dec 2024
+Bram,Tolliver,,,Globex Analytics,Founder,07 Dec 2024
+Gus,Everly,,,Litware,Product Manager,04 Dec 2024
+Cleo,Quill,,,Initech,Teaching Assistant,04 Dec 2024
+Oren,Oakhollow,,,Initech,Software Engineer,03 Dec 2024
+Yara,Hawthorne,,,Globex Analytics,Student,02 Dec 2024
+Zev,Brightwater,,,Lucerne Publishing,Software Engineer,29 Nov 2024
+Yara,Northcote,,,Contoso,Machine Learning Engineer,28 Nov 2024
+Fenna,Quill,,,Initech,Backend Developer,27 Nov 2024
+Quin,Brightwater,,,,Software Engineer,25 Nov 2024
+Yara,Kestrel,,,Adventure Works,Research Intern,21 Nov 2024
+Tove,Larkspur,,,Fabrikam,Business Analyst,16 Nov 2024
+Xavi,Penhale,,,Initech,Student,23 Oct 2024
+Milo,Larkspur,,,Globex Analytics,Frontend Developer,22 Oct 2024
+Nell,Glimmer,,,Northwind Labs,Backend Developer,21 Oct 2024
+Xavi,Larkspur,,,Globex Analytics,Data Analyst,11 Oct 2024
+Oren,Dunmore,,,Globex Analytics,Machine Learning Engineer,10 Oct 2024
+Vela,Quill,,,Lucerne Publishing,Data Analyst,03 Oct 2024
+Yara,Juniper,,,,Research Intern,28 Sep 2024
+Nell,Ivesdale,,,,Data Analyst,28 Sep 2024
+Sol,Marrow,,,Fabrikam,Student,27 Sep 2024
+Fenna,Penhale,,,Adventure Works,Software Engineer,27 Sep 2024
+Elio,Quill,,,Northwind Labs,Software Engineer,27 Sep 2024
+Fenna,Juniper,,,Contoso,Business Analyst,25 Sep 2024
+Nell,Everly,,,Northwind Labs,Research Intern,24 Sep 2024
+Dax,Northcote,,,Adventure Works,Data Scientist,22 Sep 2024
+Zev,Moorcroft,,,Litware,Frontend Developer,18 Sep 2024
+Hollis,Hawthorne,,,Northwind Labs,Software Engineer,15 Sep 2024
+Ugo,Copperfield,,,Northwind Labs,Software Engineer,15 Sep 2024
+Lumi,Brightwater,,,Fabrikam,Machine Learning Engineer,14 Sep 2024
+Kit,Penhale,,,Tailspin Robotics,Product Manager,12 Sep 2024
+Rue,Ashgrove,,,Adventure Works,Data Analyst,11 Sep 2024
+Pia,Pennywhistle,,,Northwind Labs,Machine Learning Engineer,05 Sep 2024
+Hollis,Larkspur,,,Lucerne Publishing,Data Analyst,05 Sep 2024
+Oren,Ivesdale,,,Globex Analytics,Machine Learning Engineer,28 Aug 2024
+Oren,Pennywhistle,,,,Student,22 Aug 2024
+Fenna,Oakhollow,,,,Frontend Developer,12 Aug 2024
+Tove,Glimmer,,,Fabrikam,Software Engineer,12 Aug 2024
+Yara,Oakhollow,,,Proseware,Research Intern,07 Aug 2024
+Quin,Marrow,,,Blue Yonder Airlines,Software Engineer,04 Aug 2024
+Hollis,Copperfield,,,Initech,Software Engineer,01 Aug 2024
+Yara,Kestrel,,,Initech,Frontend Developer,31 Jul 2024
+Wren,Larkspur,,,Contoso,Teaching Assistant,23 Jul 2024
+Kit,Ashgrove,,,Wide World Importers,Software Engineer,19 Jul 2024
+Rue,Hawthorne,,,Contoso,Data Analyst,18 Jul 2024
+Oren,Dunmore,,,Contoso,Student,11 Jul 2024
+Cleo,Quill,,,Globex Analytics,Business Analyst,07 Jul 2024
+Fenna,Larkspur,,,Wide World Importers,Software Engineer,07 Jul 2024
+Zev,Juniper,,,Coho Vineyard,Teaching Assistant,02 Jul 2024
+Rue,Moorcroft,,,Fabrikam,Software Engineer,29 Jun 2024
+Elio,Dunmore,,,Northwind Labs,Student,27 Jun 2024
+Quin,Juniper,,,Litware,Machine Learning Engineer,24 Jun 2024
+Lumi,Ivesdale,,,,Machine Learning Engineer,22 Jun 2024
+Dax,Ivesdale,,,Fabrikam,Research Intern,22 Jun 2024
+Xavi,Pennywhistle,,,Globex Analytics,Student,21 Jun 2024
+Pia,Quill,,,Initech,Product Manager,21 Jun 2024
+Pia,Brightwater,,,Adventure Works,Machine Learning Engineer,07 Jun 2024
+Hollis,Copperfield,,,Fabrikam,Data Analyst,07 Jun 2024
+Tove,Marrow,,,Northwind Labs,Frontend Developer,02 Jun 2024
+Nell,Dunmore,,,Blue Yonder Airlines,Data Analyst,01 Jun 2024
+Kit,Kestrel,,,Woodgrove Bank,Frontend Developer,12 May 2024
+Elio,Tolliver,,,,Machine Learning Engineer,07 May 2024
+Oren,Quill,,,Coho Vineyard,Teaching Assistant,06 May 2024
+Pia,Fairhaven,,,Blue Yonder Airlines,Founder,02 May 2024
+Milo,Marrow,,,Northwind Labs,Business Analyst,25 Apr 2024
+Wren,Fairhaven,,,Proseware,Backend Developer,18 Apr 2024
+Yara,Oakhollow,,,Globex Analytics,Student,08 Apr 2024
+Yara,Glimmer,,,Globex Analytics,Data Scientist,24 Mar 2024
+Bram,Juniper,,,Initech,Student,07 Mar 2024
+Tove,Northcote,,,Proseware,Data Analyst,05 Mar 2024
+Yara,Penhale,,,Contoso,Machine Learning Engineer,04 Mar 2024
+Nell,Larkspur,,,,Research Intern,23 Feb 2024
+Rue,Brightwater,,,Blue Yonder Airlines,Data Scientist,19 Feb 2024
+Cleo,Hawthorne,,,Fabrikam,Product Manager,19 Feb 2024
+Nell,Everly,,,Northwind Labs,Research Intern,19 Feb 2024
+Rue,Ashgrove,,,Contoso,Business Analyst,16 Feb 2024
+Wren,Pennywhistle,,,Contoso,Research Intern,04 Feb 2024
+Jory,Oakhollow,,,,Software Engineer,01 Feb 2024
+Avery,Pennywhistle,,,Coho Vineyard,Data Analyst,29 Jan 2024
+Ines,Hawthorne,,,Northwind Labs,Data Analyst,27 Jan 2024
+Ines,Dunmore,,,Fabrikam,Student,27 Jan 2024
+Ugo,Moorcroft,,,Adventure Works,Data Analyst,24 Jan 2024
+Avery,Larkspur,,,Northwind Labs,Software Engineer,23 Jan 2024
+Gus,Kestrel,,,,Founder,22 Jan 2024
+Elio,Oakhollow,,,Initech,Student,10 Jan 2024
+Fenna,Kestrel,,,Fourth Coffee,Data Analyst,04 Jan 2024
+Tove,Kestrel,,,Woodgrove Bank,Data Scientist,20 Dec 2023
+Avery,Marrow,,,Northwind Labs,Research Intern,13 Dec 2023
+Kit,Oakhollow,,,Tailspin Robotics,Student,13 Dec 2023
+Zev,Oakhollow,,,Northwind Labs,Teaching Assistant,08 Dec 2023
+Fenna,Ivesdale,,,Adventure Works,Business Analyst,06 Dec 2023
+Milo,Glimmer,,,Wide World Importers,Student,04 Dec 2023
+Oren,Ivesdale,,,Litware,Research Intern,30 Nov 2023
+Oren,Juniper,,,Fabrikam,Business Analyst,30 Nov 2023
+Wren,Oakhollow,,,Globex Analytics,Software Engineer,16 Nov 2023
+Lumi,Brightwater,,,Northwind Labs,Business Analyst,16 Nov 2023
+Gus,Pennywhistle,,,Initech,Student,13 Nov 2023
+Tove,Moorcroft,,,Fabrikam,Student,11 Nov 2023
+Wren,Tolliver,,,,Student,11 Nov 2023
+Pia,Penhale,,,Wide World Importers,Software Engineer,06 Nov 2023
+Lumi,Pennywhistle,,,Lucerne Publishing,Research Intern,30 Oct 2023
+Quin,Moorcroft,,,Lucerne Publishing,Data Scientist,16 Oct 2023
+Ines,Kestrel,,,Fabrikam,Machine Learning Engineer,13 Oct 2023
+Quin,Copperfield,,,Fabrikam,Research Intern,11 Oct 2023
+Hollis,Fairhaven,,,Adventure Works,Research Intern,08 Oct 2023
+Zev,Oakhollow,,,,Research Intern,23 Sep 2023
+Ines,Juniper,,,Northwind Labs,Machine Learning Engineer,21 Sep 2023
+Kit,Larkspur,,,Northwind Labs,Frontend Developer,17 Sep 2023
+Nell,Brightwater,,,Northwind Labs,Software Engineer,24 Aug 2023
+Sol,Everly,,,Initech,Software Engineer,20 Aug 2023
+Quin,Hawthorne,,,Globex Analytics,Product Manager,18 Aug 2023
+Rue,Everly,,,Northwind Labs,Software Engineer,13 Aug 2023
+Lumi,Copperfield,,,,Backend Developer,13 Aug 2023
+Wren,Everly,,,Contoso,Software Engineer,12 Aug 2023
+Fenna,Northcote,,,Northwind Labs,Founder,07 Aug 2023
+Bram,Quill,,,Globex Analytics,Machine Learning Engineer,02 Aug 2023
+Lumi,Northcote,,,Proseware,Software Engineer,25 Jul 2023
+Nell,Moorcroft,,,Litware,Machine Learning Engineer,25 Jul 2023
+Rue,Ashgrove,,,Adventure Works,Data Analyst,25 Jul 2023
+Bram,Marrow,,,Wide World Importers,Product Manager,15 Jul 2023
+Fenna,Tolliver,,,Proseware,Data Scientist,09 Jul 2023
+Kit,Marrow,,,Wide World Importers,Student,04 Jul 2023
+Ines,Pennywhistle,,,Initech,Software Engineer,26 Jun 2023
+Sol,Ivesdale,,,Northwind Labs,Product Manager,22 Jun 2023
+Jory,Hawthorne,,,Adventure Works,Backend Developer,19 Jun 2023
+Sol,Juniper,,,Woodgrove Bank,Product Manager,13 Jun 2023
+Kit,Ashgrove,,,Tailspin Robotics,Student,07 Jun 2023
+Dax,Hawthorne,,,,Student,02 Jun 2023
+Oren,Kestrel,,,Fabrikam,Data Scientist,28 May 2023
+Hollis,Moorcroft,,,,Data Scientist,15 May 2023
+Rue,Moorcroft,,,Contoso,Teaching Assistant,14 May 2023
+Wren,Juniper,,,,Student,13 May 2023
+Dax,Brightwater,,,Lucerne Publishing,Software Engineer,09 May 2023
+Jory,Brightwater,,,Initech,Data Scientist,08 May 2023
+Yara,Glimmer,,,Globex Analytics,Student,04 May 2023
+Tove,Tolliver,,,Tailspin Robotics,Founder,27 Apr 2023
+Ines,Marrow,,,,Backend Developer,30 Mar 2023
+Ines,Fairhaven,,,Litware,Research Intern,28 Mar 2023
+Nell,Everly,,,Initech,Data Scientist,27 Feb 2023
+Zev,Fairhaven,,,,Data Analyst,26 Feb 2023
+Oren,Ashgrove,,,Fabrikam,Founder,25 Feb 2023
+Cleo,Penhale,,,Contoso,Student,14 Feb 2023
+Sol,Ashgrove,,,Initech,Student,05 Feb 2023
+Xavi,Brightwater,,,Proseware,Research Intern,04 Feb 2023
+Wren,Northcote,,,Litware,Student,03 Feb 2023
+Quin,Dunmore,,,,Software Engineer,03 Feb 2023
+Sol,Moorcroft,,,Adventure Works,Machine Learning Engineer,24 Jan 2023
+Elio,Copperfield,,,Wide World Importers,Data Scientist,29 Dec 2022
+Dax,Kestrel,,,Blue Yonder Airlines,Data Analyst,19 Dec 2022
+Bram,Penhale,,,Adventure Works,Data Scientist,08 Dec 2022
+Quin,Juniper,,,Globex Analytics,Business Analyst,28 Nov 2022
+Yara,Dunmore,,,Lucerne Publishing,Teaching Assistant,18 Nov 2022
+Quin,Kestrel,,,,Frontend Developer,05 Nov 2022
+Gus,Pennywhistle,,,Adventure Works,Teaching Assistant,07 Sep 2022
+Bram,Quill,,,,Software Engineer,16 Aug 2022

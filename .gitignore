@@ -1,5 +1,7 @@
 # Private data: never commit
 data/
+!web/src/data/
+!web/public/data/
 raw/
 analysis/private/
 *.csv
